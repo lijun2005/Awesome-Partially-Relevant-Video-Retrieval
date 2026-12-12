@@ -28,7 +28,7 @@ A paper list of partially relevant video retrieval.
 
 - `NeurIPS 2026` Towards Generalizable Partially Relevant Video Retrieval [[Paper]](https://openreview.net/forum?id=c1UGpalx0Y#discussion) 
 
-- `NeurIPS 2026` TF-PRVR: Training-Free Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/abs/2610.07925)
+- `NeurIPS 2026` TF-PRVR: Training-Free Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/abs/2610.07925) [[Code]](https://github.com/PerceptualAI-Lab/TF-PRVR)
  
 - `TIP 2026`  Bidirectional Cross-Modal Collaborative Alignment via Semantic-Guided Visual Embeddings for Partially Relevant Video Retrieval 
   [[Paper]](https://ieeexplore.ieee.org/abstract/document/11370453)  [[Code]](https://github.com/cyanlll/BOA)
@@ -60,7 +60,7 @@ A paper list of partially relevant video retrieval.
 
 - `Arxiv Preprint` Concentrate After Imagination: Text-Conditioned Evidence Grounding for Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/pdf/2609.08999)
 
-- `Arxiv Preprint` PreFeR: Preservation-aware Feature Refinement for Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/pdf/2612.06996)
+- `Arxiv Preprint` PreFeR: Preservation-aware Feature Refinement for Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/pdf/2612.06996) [[Code]](https://github.com/nian2877/PreFeR)
 
 ## 2025
 
