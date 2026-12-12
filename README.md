@@ -8,11 +8,16 @@ A paper list of partially relevant video retrieval.
 
 **:star: If Awesome-PRVR is helpful to your  projects, please help star this repo. Thanks! :hugs:**
 ## Table of Contents
+- [2027](#2027)
 - [2026](#2026)
 - [2025](#2025)
 - [2024](#2024)
 - [2023](#2023)
 - [2022](#2022)
+
+## 2027
+- `Neurocomputing` CRUSH: Cross-granularity uncertainty and semantic hard-negative matching for partially relevant video retrieval
+  [[Paper]](https://www.sciencedirect.com/science/article/pii/S0925231226031929)
 
 ## 2026
 - `ICML 2026` 🤗 Revisiting Uncertainty: On Evidential Learning for Partially Relevant Video Retrieval
@@ -21,10 +26,14 @@ A paper list of partially relevant video retrieval.
 - `CVPR 2026` 🤗 Imagine Before Concentration: Diffusion-Guided Registers Enhance Partially Relevant Video Retrieval
   [[Paper]](https://arxiv.org/abs/2604.03653) [[Code]](https://github.com/lijun2005/CVPR26-DreamPRVR)
 
+- `NeurIPS 2026` Towards Generalizable Partially Relevant Video Retrieval [[Paper]](https://openreview.net/forum?id=c1UGpalx0Y#discussion) 
+
+- `NeurIPS 2026` TF-PRVR: Training-Free Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/abs/2610.07925)
+ 
 - `TIP 2026`  Bidirectional Cross-Modal Collaborative Alignment via Semantic-Guided Visual Embeddings for Partially Relevant Video Retrieval 
   [[Paper]](https://ieeexplore.ieee.org/abstract/document/11370453)  [[Code]](https://github.com/cyanlll/BOA)
 
-- `ACMMM 2026` CurvSpec: Adaptive Multi-Curvature Learning for Partial Relevant Video Retrieval [todo]
+- `ACMMM 2026` CurvSpec: Adaptive Multi-Curvature Learning for Partial Relevant Video Retrieval [[Paper]](https://dl.acm.org/doi/abs/10.1145/3767308.3835167)
 
 - `EMNLP 2026` Intrinsic Temporal Adaptation of CLIP for Partially Relevant Video Retrieval   [[Paper]](https://arxiv.org/pdf/2609.04800)  [[Code]](https://github.com/hynnsk/ITA)
 
@@ -51,6 +60,7 @@ A paper list of partially relevant video retrieval.
 
 - `Arxiv Preprint` Concentrate After Imagination: Text-Conditioned Evidence Grounding for Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/pdf/2609.08999)
 
+- `Arxiv Preprint` PreFeR: Preservation-aware Feature Refinement for Partially Relevant Video Retrieval [[Paper]](https://arxiv.org/pdf/2612.06996)
 
 ## 2025
 
